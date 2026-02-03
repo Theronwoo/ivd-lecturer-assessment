@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>评分记录管理 - IVD临床应用讲师资质学员能力评估系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="back-button">
+                <button class="btn-secondary" id="backToScene">← 返回</button>
+            </div>
+            <h1>评分记录管理</h1>
+        </div>
+        
+        <div class="records-controls">
+            <div class="control-group">
+                <button class="btn-primary" id="exportExcel">导出Excel</button>
+                <button class="btn-secondary" id="clearRecords">清空记录</button>
+            </div>
+            <div class="search-group">
+                <input type="text" id="searchInput" placeholder="搜索评委或学员姓名...">
+            </div>
+        </div>
+        
+        <div class="records-table-container">
+            <table class="records-table">
+                <thead>
+                    <tr>
+                        <th>序号</th>
+                        <th>评分类型</th>
+                        <th>评委姓名</th>
+                        <th>学员姓名</th>
+                        <th>所属大区</th>
+                        <th>所属分公司</th>
+                        <th>平均分</th>
+                        <th>评分时间</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="recordsTableBody">
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="no-records" id="noRecords" style="display: none;">
+            <p>暂无评分记录</p>
+        </div>
+    </div>
+    
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">评分详情</h2>
+                <span class="close" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

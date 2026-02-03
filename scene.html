@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>评分场景选择 - IVD临床应用讲师资质学员能力评估系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>评分场景选择</h1>
+        </div>
+        
+        <div class="info-display">
+            <p><strong>评委：</strong><span id="displayJudgeName"></span></p>
+            <p><strong>学员：</strong><span id="displayStudentName"></span></p>
+            <p><strong>所属大区：</strong><span id="displayRegion"></span></p>
+            <p><strong>所属分公司：</strong><span id="displayBranch"></span></p>
+        </div>
+        
+        <div class="scene-selection">
+            <div class="scene-card" id="speechScene">
+                <div class="scene-icon">🎤</div>
+                <h2>演讲评分</h2>
+                <p>对学员的演讲表达能力、逻辑思维、内容组织等方面进行综合评估</p>
+                <button class="btn-scene">进入演讲评分</button>
+            </div>
+            
+            <div class="scene-card" id="oralScene">
+                <div class="scene-icon">💬</div>
+                <h2>口试评分</h2>
+                <p>对学员的专业知识掌握、应变能力、问题解答等方面进行综合评估</p>
+                <button class="btn-scene">进入口试评分</button>
+            </div>
+            
+            <div class="scene-card" id="recordsScene">
+                <div class="scene-icon">📊</div>
+                <h2>评分记录</h2>
+                <p>查看和管理所有评分记录，支持导出Excel文件</p>
+                <button class="btn-scene">进入评分记录</button>
+            </div>
+        </div>
+        
+        <div class="button-container">
+            <button class="btn-secondary" id="backToHome">返回首页</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

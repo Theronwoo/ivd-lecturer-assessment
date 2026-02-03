@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>演讲评分系统 - IVD临床应用讲师资质学员能力评估系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="back-button">
+                <button class="btn-secondary" id="speechBackToScene">← 返回</button>
+            </div>
+            <h1>演讲评分系统</h1>
+        </div>
+        
+        <div class="info-display">
+            <p><strong>评委：</strong><span id="displayJudgeName"></span></p>
+            <p><strong>学员：</strong><span id="displayStudentName"></span></p>
+        </div>
+        
+        <div class="rating-rules">
+            <h2>评分规则说明</h2>
+            <ul>
+                <li>本场景包含8个评分维度</li>
+                <li>每个维度满分100分</li>
+                <li>请根据评分标准客观公正评分</li>
+                <li>评分过程中可添加评价说明</li>
+            </ul>
+        </div>
+        
+        <div class="rating-form">
+            <form id="speechRatingForm">
+                <div class="rating-item">
+                    <h3>1. 培训用具准备与应用</h3>
+                    <div class="score-input-container">
+                        <label for="toolScore">分数：</label>
+                        <input type="number" id="toolScore" name="toolScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="toolScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="toolComment">评价说明：</label>
+                        <textarea id="toolComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>2. 台风：仪表仪态、语速、语调、音量</h3>
+                    <div class="score-input-container">
+                        <label for="styleScore">分数：</label>
+                        <input type="number" id="styleScore" name="styleScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="styleScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="styleComment">评价说明：</label>
+                        <textarea id="styleComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>3. 授课思路：思路清晰、重点突出</h3>
+                    <div class="score-input-container">
+                        <label for="thinkingScore">分数：</label>
+                        <input type="number" id="thinkingScore" name="thinkingScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="thinkingScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="thinkingComment">评价说明：</label>
+                        <textarea id="thinkingComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>4. 表达能力：流畅、简炼、准确</h3>
+                    <div class="score-input-container">
+                        <label for="expressionScore">分数：</label>
+                        <input type="number" id="expressionScore" name="expressionScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="expressionScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="expressionComment">评价说明：</label>
+                        <textarea id="expressionComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>5. 控场能力：授课时间、节奏、气氛，灵活应变、互动沟通</h3>
+                    <div class="score-input-container">
+                        <label for="controlScore">分数：</label>
+                        <input type="number" id="controlScore" name="controlScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="controlScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="controlComment">评价说明：</label>
+                        <textarea id="controlComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>6. 培训 PPT 质量：准确性、排版</h3>
+                    <div class="score-input-container">
+                        <label for="pptScore">分数：</label>
+                        <input type="number" id="pptScore" name="pptScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="pptScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="pptComment">评价说明：</label>
+                        <textarea id="pptComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>7. 培训材料熟悉度</h3>
+                    <div class="score-input-container">
+                        <label for="familiarityScore">分数：</label>
+                        <input type="number" id="familiarityScore" name="familiarityScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="familiarityScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="familiarityComment">评价说明：</label>
+                        <textarea id="familiarityComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="rating-item">
+                    <h3>8. 培训要点讲解覆盖度</h3>
+                    <div class="score-input-container">
+                        <label for="coverageScore">分数：</label>
+                        <input type="number" id="coverageScore" name="coverageScore" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="coverageScoreError"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="coverageComment">评价说明：</label>
+                        <textarea id="coverageComment" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="total-score">
+                    <p>平均分：<span id="speechTotalScore">0</span></p>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="btn-primary" id="submitButton">提交评分</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

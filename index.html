@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVD临床应用讲师资质学员能力评估系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>IVD临床应用讲师资质学员能力评估系统</h1>
+        </div>
+        
+        <div class="form-container">
+            <form id="infoForm" novalidate>
+                <div class="form-group">
+                    <label for="judgeName">
+                        评委姓名 <span class="required">*</span>
+                    </label>
+                    <input type="text" id="judgeName" name="judgeName" required placeholder="请输入评委姓名">
+                    <span class="error-message" id="judgeNameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentName">
+                        学员姓名 <span class="required">*</span>
+                    </label>
+                    <input type="text" id="studentName" name="studentName" required placeholder="请输入学员姓名">
+                    <span class="error-message" id="studentNameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="region">
+                        所属大区 <span class="required">*</span>
+                    </label>
+                    <select id="region" name="region" required>
+                        <option value="">请选择所属大区</option>
+                        <option value="东北区">东北区</option>
+                        <option value="华北区">华北区</option>
+                        <option value="西北区">西北区</option>
+                        <option value="西南区">西南区</option>
+                        <option value="华东区">华东区</option>
+                        <option value="华南区">华南区</option>
+                    </select>
+                    <span class="error-message" id="regionError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="branch">
+                        所属分公司 <span class="required">*</span>
+                    </label>
+                    <select id="branch" name="branch" required disabled>
+                        <option value="">请先选择所属大区</option>
+                    </select>
+                    <span class="error-message" id="branchError"></span>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="btn-primary">开始评分</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

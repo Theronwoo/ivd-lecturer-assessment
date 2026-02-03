@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>口试评分系统 - IVD临床应用讲师资质学员能力评估系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="back-button">
+                <button class="btn-secondary" id="oralBackToScene">← 返回</button>
+            </div>
+            <h1>口试评分系统</h1>
+        </div>
+        
+        <div class="info-display">
+            <p><strong>评委：</strong><span id="displayJudgeName"></span></p>
+            <p><strong>学员：</strong><span id="displayStudentName"></span></p>
+        </div>
+        
+        <div class="rating-form">
+            <form id="oralRatingForm">
+                <div class="question-item">
+                    <h3>问题 1</h3>
+                    <div class="question-input-container">
+                        <label for="question1">问题内容：</label>
+                        <textarea id="question1" name="question1" rows="3" placeholder="请输入问题内容"></textarea>
+                    </div>
+                    <div class="score-input-container">
+                        <label for="score1">分数：</label>
+                        <input type="number" id="score1" name="score1" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="score1Error"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="comment1">评价说明：</label>
+                        <textarea id="comment1" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="question-item">
+                    <h3>问题 2</h3>
+                    <div class="question-input-container">
+                        <label for="question2">问题内容：</label>
+                        <textarea id="question2" name="question2" rows="3" placeholder="请输入问题内容"></textarea>
+                    </div>
+                    <div class="score-input-container">
+                        <label for="score2">分数：</label>
+                        <input type="number" id="score2" name="score2" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="score2Error"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="comment2">评价说明：</label>
+                        <textarea id="comment2" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="question-item">
+                    <h3>问题 3</h3>
+                    <div class="question-input-container">
+                        <label for="question3">问题内容：</label>
+                        <textarea id="question3" name="question3" rows="3" placeholder="请输入问题内容"></textarea>
+                    </div>
+                    <div class="score-input-container">
+                        <label for="score3">分数：</label>
+                        <input type="number" id="score3" name="score3" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="score3Error"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="comment3">评价说明：</label>
+                        <textarea id="comment3" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="question-item">
+                    <h3>问题 4</h3>
+                    <div class="question-input-container">
+                        <label for="question4">问题内容：</label>
+                        <textarea id="question4" name="question4" rows="3" placeholder="请输入问题内容"></textarea>
+                    </div>
+                    <div class="score-input-container">
+                        <label for="score4">分数：</label>
+                        <input type="number" id="score4" name="score4" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="score4Error"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="comment4">评价说明：</label>
+                        <textarea id="comment4" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="question-item">
+                    <h3>问题 5</h3>
+                    <div class="question-input-container">
+                        <label for="question5">问题内容：</label>
+                        <textarea id="question5" name="question5" rows="3" placeholder="请输入问题内容"></textarea>
+                    </div>
+                    <div class="score-input-container">
+                        <label for="score5">分数：</label>
+                        <input type="number" id="score5" name="score5" min="0" max="100" step="1" required placeholder="请输入0-100的整数">
+                        <span class="error-message" id="score5Error"></span>
+                    </div>
+                    <div class="comment-container">
+                        <label for="comment5">评价说明：</label>
+                        <textarea id="comment5" rows="3" placeholder="系统将根据分数自动生成评语"></textarea>
+                    </div>
+                </div>
+                
+                <div class="total-score">
+                    <p>平均分：<span id="oralTotalScore">0</span></p>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="btn-primary" id="submitOralButton">提交评分</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
